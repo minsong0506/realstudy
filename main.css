@@ -1711,14 +1711,22 @@
   }
 
   /* 음성 대사 하단 줄 보더 바텀 */
+  /* 음성 대사: 줄마다 <p>로 감싸고 아래 줄(보더)을 준다 */
   table.blue-table .voice-table.sub-table-blue td:nth-child(even) {
-      padding: 0 10px;
-      line-height: 34px;
-      background-image:
-          linear-gradient(to top, var(--nw-bg-alt) 1px, transparent 1px),
-          repeating-linear-gradient(to bottom, transparent 0, transparent 33px, #e2e2e4 33px, #e2e2e4 34px);
+      padding: 0;
       font-size: 15px;
       text-align: left !important;
+  }
+
+  table.blue-table .voice-table.sub-table-blue td:nth-child(even) p {
+      margin: 0;
+      padding: 5px 10px;
+      line-height: 24px;
+      border-bottom: 1px solid var(--nw-border);
+  }
+
+  table.blue-table .voice-table.sub-table-blue td:nth-child(even) p:last-child {
+      border-bottom: 0;
   }
 
   /* 반응형 */
